@@ -19,9 +19,12 @@
 # Dev Tools
 * [moralis](https://moralis.io/)
 * [Wyvern Protocol](https://wyvernprotocol.com/)
+* [0xcert](https://github.com/0xcert/framework)
+* [HQ20/contracts](https://github.com/HQ20/contracts)
 
 <br/><br/>
 
 # Github projects
+## NFT Marketplace Examples
 * [dabit3/polygon-ethereum-nextjs-marketplace](https://github.com/dabit3/polygon-ethereum-nextjs-marketplace)
 * [silviopaganini/nft-market](https://github.com/silviopaganini/nft-market)
