@@ -28,3 +28,8 @@
 ## NFT Marketplace Examples
 * [dabit3/polygon-ethereum-nextjs-marketplace](https://github.com/dabit3/polygon-ethereum-nextjs-marketplace)
 * [silviopaganini/nft-market](https://github.com/silviopaganini/nft-market)
+
+<br/><br/>
+
+# Blog
+* [Create an Art Marketplace in Ethereum with ERC-721 Tokens in 10 Minutes Using 0xcert](https://merunasgrincalaitis.medium.com/create-an-art-marketplace-in-ethereum-with-erc-721-tokens-in-10-minutes-using-0xcert-f059fc951904)
