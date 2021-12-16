@@ -27,6 +27,7 @@
 # Github projects
 ## NFT Marketplace Examples
 * [dabit3/polygon-ethereum-nextjs-marketplace](https://github.com/dabit3/polygon-ethereum-nextjs-marketplace)
+  * [youtube tutorial: How to Build a Full Stack NFT Marketplace on Ethereum with Polygon and Next.js](https://www.youtube.com/watch?v=GKJBEEXUha0&t=1s)
 * [silviopaganini/nft-market](https://github.com/silviopaganini/nft-market)
 
 <br/><br/>
