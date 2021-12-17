@@ -21,6 +21,9 @@
 * [Wyvern Protocol](https://wyvernprotocol.com/)
 * [0xcert](https://github.com/0xcert/framework)
 * [HQ20/contracts](https://github.com/HQ20/contracts)
+* [HardHat](https://hardhat.org/)
+  * plugins
+    * [hardhat-etherscan-abi](https://www.npmjs.com/package/hardhat-etherscan-abi): Hardhat plugin that fetches verified contract ABI from Etherscan.
 
 <br/><br/>
 
