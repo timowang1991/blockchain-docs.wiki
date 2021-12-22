@@ -3,6 +3,11 @@
 
 <br/><br/>
 
+# MetaMask
+* [Chainlist](https://chainlist.org/): Helping users connect to EVM powered networks
+
+<br/><br/>
+
 # Existing NFT apps
 ## Multimedia
 * [Opensea](https://opensea.io/)
