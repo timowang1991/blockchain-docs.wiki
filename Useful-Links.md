@@ -29,6 +29,7 @@
 * [HardHat](https://hardhat.org/)
   * plugins
     * [hardhat-etherscan-abi](https://www.npmjs.com/package/hardhat-etherscan-abi): Hardhat plugin that fetches verified contract ABI from Etherscan.
+* [The Graph](https://thegraph.com/): Blockchain search/query/indexing
 
 <br/><br/>
 
