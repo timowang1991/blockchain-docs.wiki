@@ -30,6 +30,8 @@
   * plugins
     * [hardhat-etherscan-abi](https://www.npmjs.com/package/hardhat-etherscan-abi): Hardhat plugin that fetches verified contract ABI from Etherscan.
 * [The Graph](https://thegraph.com/): Blockchain search/query/indexing
+* [Wallet Owner Signature](https://codesandbox.io/s/react-eth-metamask-signatures-ibuxj?file=/src/VerifyMessage.js:235-457)
+  * [Youtube tutorial: Sign and Verify messages with  React.js and MetaMask](https://www.youtube.com/watch?v=vhUjCLYlnMM&ab_channel=ArturChmaro)
 
 <br/><br/>
 
